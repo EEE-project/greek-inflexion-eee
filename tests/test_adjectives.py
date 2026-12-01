@@ -79,6 +79,13 @@ def test_3_1_3_upsilon_stem(gi):
     assert "ταχύ" in gi.generate("ταχύς", "NSN")
 
 
+def test_3_1_3_upsilon_stem_masc_dative_and_plural(gi):
+    """ταχύς -- masculine dative singular and plural are the -ε- stem forms, not ταχύες, ταχύων (and so not the adverb ταχύως)."""
+    expected = {"DSM": "ταχεῖ", "NPM": "ταχεῖς", "GPM": "ταχέων", "DPM": "ταχέσι(ν)", "APM": "ταχεῖς"}
+    for key, form in expected.items():
+        assert set(gi.generate("ταχύς", key)) == {form}, key
+
+
 def test_3_3_sigma_stem(gi):
     """ἀληθής — 3-3 sigma-stem — neuter nominative singular is ες-form."""
     assert "ἀληθής" in gi.generate("ἀληθής", "NSM")

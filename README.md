@@ -223,6 +223,12 @@ for the upstream documentation.
   `forms:` overrides for just those 5 cells (same pattern as `ταχύς`'s entry
   in the same file); the unaffected DSF/NPF/DPF and all masc/neut cells stay
   on the regular mechanism.
+  `ταχύς` had 8 wrong masculine cells: the dative singular, the nominative, genitive, dative
+  and accusative plural, and the accusative, vocative and dative dual came out of the noun rule
+  for υ-stems (`ταχύες`, `ταχύων`), so the adverb that `ancient-greek-backend-eee` derives from the
+  genitive plural was `ταχύως`. Fixed via `forms:` overrides for those 8 cells (`ταχεῖς`, `ταχέων`,
+  adverb `ταχέως`). Perseids Morpheus confirmed 5 of them; the Wiktionary table shows the other 3
+  (accusative plural, accusative and vocative dual).
 
 - **Improved accent engine** — correct handling of nominal accent overrides for
   neuter forms; `_fix_nominal_oxytone` converts acute on inflected long ultima to
@@ -242,9 +248,9 @@ for the upstream documentation.
   (δικαία), with no override. In `accent.py`, the nominative, accusative and vocative dual of an oxytone keeps its acute (θεώ),
   while the genitive-dual takes the circumflex (θεοῖν); the contracted -ει keeps its circumflex (ἀληθεῖ). The 3rd-declension
   -υ rule leaves out stems in -ευ and -αυ, so Ζεύς, which has no dual, gets none. Small data entries cover ἀνήρ (an accent
-  override for the nominative dual) and ταχύς (two curated forms). Not covered: the -ας neuters such as γῆρας, the proper names in
+  override for the nominative dual) and ταχύς (five curated forms). Not covered: the -ας neuters such as γῆρας, the proper names in
   -κλῆς such as Περικλῆς, and the ντ-stems. Perseids Morpheus confirmed every dual form generated for a lemma's own gender in the bundled lexicons and in the course noun and
-  adjective files (the Wiktionary tables confirmed three more); the answers are in `tools/morpheus/cache/`, and
+  adjective files (the Wiktionary tables confirmed five more); the answers are in `tools/morpheus/cache/`, and
   `tests/test_data/noun_dual_test.yaml` holds the frozen forms. The dual forms come out of `generate()` and of the backend's `paradigm()`;
   `analyze()` and the paradigm tables do not show them, because the tag tables have no dual rows.
 

@@ -313,7 +313,7 @@
     GDN: ἀληθοῖν
 
 -
-    source: Wiktionary inflection table, checked 2026-10-14 (Morpheus has no dual reading of the form)
+    source: Wiktionary inflection table, checked 2026-10-14 and 2026-12-01 (Morpheus has no dual reading of the nominative form)
     kind: adj
     lexicon: default
     # υ-stem adjective: curated forms
@@ -321,6 +321,9 @@
 
     NDM: ταχεῖ
     GDM: ταχέοιν
+    ADM: ταχεῖ
+    VDM: ταχεῖ
+    DDM: ταχέοιν
 
 -
     source: Perseids Morpheus, checked 2026-10-14
